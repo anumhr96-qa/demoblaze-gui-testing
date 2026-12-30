@@ -1,6 +1,6 @@
-# GUI and Responsiveness Testing: Demoblaze (practice project)
+# GUI and Responsiveness Testing: Demoblaze (Demo Project)
 
-Practice project on the public demo store https://www.demoblaze.com, done with AI assistance. Checks ran in Chrome, mostly at simulated widths from 375 to 1366 px. Not tested on real devices or other browsers.
+Demo project on the public store https://www.demoblaze.com. Checks ran in Chrome, mostly at simulated widths from 375 to 1366 px. Not tested on real devices or other browsers.
 
 ## Results
 
