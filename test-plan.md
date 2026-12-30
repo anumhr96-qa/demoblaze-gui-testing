@@ -1,4 +1,4 @@
-# Test Plan: Demoblaze GUI and Responsiveness (practice project)
+# Test Plan: Demoblaze GUI and Responsiveness (Demo Project)
 
 | Item | Details |
 |---|---|
@@ -9,4 +9,4 @@
 | Approach | Manual visual checks and browser inspection in Chrome, mostly at simulated widths |
 | Pass rule | Content is visible, usable and not cut off or covered |
 | Deliverables | Test cases, bug reports, run report |
-| Note | Practice project done with AI assistance; plan written up after the run |
+| Note | Demo project; plan written up after the run |
